@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="hi" dir="ltr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>गोपनीयता नीति · Coin Kitty · Badaba Studio</title>
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="../../img/badaba-cat-3d.svg" type="image/svg+xml">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem("badaba-theme"); } catch (e) {}
+  if (t !== "dark" && t !== "light") t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", t);
+})();
+</script>
+<style>
+@font-face { font-family: "Rubik"; src: url("../../fonts/Rubik-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("../../fonts/Nunito-Variable.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+[data-theme="dark"] { --bg: #0A0F1F; --text: #F3F1FF; --muted: #B3B8DA; --surface: rgba(255, 255, 255, 0.05); --border: rgba(255, 255, 255, 0.12); --cyan: #3FD6FF; --code: rgba(255, 255, 255, 0.08); color-scheme: dark; }
+[data-theme="light"] { --bg: #F6F4FF; --text: #141A33; --muted: #4E5677; --surface: #FFFFFF; --border: rgba(20, 26, 51, 0.12); --cyan: #00799E; --code: #ECE9FA; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 500 17px/1.65 "Nunito", system-ui, sans-serif; }
+a { color: var(--cyan); }
+:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; border-radius: 8px; }
+header { border-bottom: 1px solid var(--border); }
+header div { max-width: 820px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font: 700 20px "Rubik", sans-serif; flex-grow: 1; }
+.brand img { width: 40px; height: 40px; }
+nav { display: flex; gap: 2px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 3px; }
+nav a { min-width: 44px; min-height: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 11px; text-decoration: none; color: var(--text); font-weight: 900; font-size: 13px; }
+nav a[aria-current="page"] { background: #FFC93C; color: #141A33; }
+.theme { width: 44px; height: 44px; border-radius: 14px; border: 1px solid var(--border); background: var(--surface); color: var(--text); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+.theme svg { width: 20px; height: 20px; }
+[data-theme="dark"] .sun-hide, [data-theme="light"] .moon-hide { display: none; }
+main { max-width: 820px; margin: 0 auto; padding: 32px 20px 48px; }
+article { background: var(--surface); border: 1px solid var(--border); border-radius: 28px; padding: 36px; }
+h1, h2, h3 { font-family: "Rubik", sans-serif; font-weight: 700; line-height: 1.2; }
+h1 { font-size: 34px; margin: 0 0 12px; }
+h2 { font-size: 22px; margin: 28px 0 8px; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+code { background: var(--code); border-radius: 6px; padding: 0 5px; }
+.back { display: inline-block; margin-top: 24px; font-weight: 800; }
+footer { text-align: center; color: var(--muted); font-size: 14px; padding: 0 20px 40px; }
+@media (max-width: 600px) { article { padding: 20px; border-radius: 22px; } h1 { font-size: 28px; } body { font-size: 16px; } }
+</style>
+</head>
+<body>
+<header><div>
+<a class="brand" href="../../?lang=hi"><img src="../../img/badaba-cat-3d.svg" alt="" width="40" height="40">Badaba Studio</a>
+<nav aria-label="भाषा"><a href="en.html" lang="en">EN</a><a href="tr.html" lang="tr">TR</a><a href="es.html" lang="es">ES</a><a href="fr.html" lang="fr">FR</a><a href="zh.html" lang="zh">ZH</a><a href="ar.html" lang="ar">AR</a><a href="hi.html" lang="hi" aria-current="page">HI</a></nav>
+<button type="button" class="theme" id="theme" aria-label="">
+<svg class="moon-hide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"></path></svg>
+<svg class="sun-hide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
+</button>
+</div></header>
+<main>
+<article>
+<h1>गोपनीयता नीति</h1>
+<p><strong>गेम:</strong> Coin Kitty (तुर्की में Kumbara Kedi)</p>
+<p><strong>लागू होने की तारीख:</strong> 28 नवंबर 2026 (2026-11-28)</p>
+<p>यह नीति बताती है कि यह गेम ("गेम", "हम", "हमें") जानकारी को कैसे संभालता है। संक्षेप में: <strong>हम खुद कोई निजी डेटा इकट्ठा नहीं करते।</strong> गेम में इन-गेम इनाम के लिए वैकल्पिक वीडियो विज्ञापन हैं; ये Google AdMob से आते हैं, जो विज्ञापन माँगे जाने या दिखाए जाने पर डिवाइस की कुछ जानकारी इकट्ठा करता है (सेक्शन 3)। अगर आप वैकल्पिक क्लाउड सेव चालू करते हैं, तो आपकी प्रोग्रेस की एक कॉपी आपके अपने Google Play Games या Apple Game Center अकाउंट में रखी जाती है, जिसे हम नहीं देख सकते।</p>
+<h2>1. हम कौन-सी जानकारी इकट्ठा करते हैं</h2>
+<p>कोई नहीं। गेम का अपना कोई अकाउंट, लॉगिन या साइन-अप नहीं है। यह आपका नाम, ईमेल पता, फोन नंबर, लोकेशन, कॉन्टैक्ट, फोटो या कोई और निजी जानकारी नहीं माँगता, और हमें आपके बारे में कोई डेटा नहीं मिलता। आप गेम के हीरो के लिए कोई नाम लिख सकते हैं (उदाहरण के लिए "Richie" की जगह); वह नाम आपके डिवाइस की सेव फाइल में ही रहता है (सेक्शन 2) और कभी कहीं नहीं भेजा जाता। सेक्शन 3 में बताई गई विज्ञापन सेवा Google चलाता है, हम नहीं।</p>
+<h2>2. आपके डिवाइस पर सेव की गई जानकारी</h2>
+<p>आपकी प्रोग्रेस बचाए रखने के लिए गेम सिर्फ आपके डिवाइस पर एक छोटी फाइल सेव करता है। इसमें इस तरह की चीजें होती हैं:</p>
+<ul>
+<li>आपके सबसे अच्छे स्कोर और डेली गुल्लक के नतीजे,</li>
+<li>आपका जेब खर्च (गेम के अंदर की रकम, असली पैसा नहीं), कमरे की सजावट और अनलॉक की गई गुल्लक स्किन,</li>
+<li>आपकी सेटिंग्स, जैसे भाषा और आवाज।</li>
+<li>आपका लिखा हुआ हीरो का नाम, अगर आपने उसे बदला है।</li>
+</ul>
+<p>यह फाइल गेम के जरिए कभी आपके डिवाइस से बाहर नहीं जाती, और हम इसे न देख सकते हैं, न इस तक पहुँच सकते हैं। आप गेम को अनइंस्टॉल करके या डिवाइस की सेटिंग्स में गेम का डेटा साफ करके इसे कभी भी मिटा सकते हैं। इसे मिटाने से आपकी प्रोग्रेस भी रीसेट हो जाती है।</p>
+<p>आपके डिवाइस की सेटिंग्स के अनुसार, आपका फोन या टैबलेट ऐप डेटा को अपने बैकअप में शामिल कर सकता है (उदाहरण के लिए Google या iCloud बैकअप)। उन बैकअप को Google या Apple अपनी-अपनी गोपनीयता नीतियों के तहत संभालते हैं, हम नहीं।</p>
+<h2>3. ऑफलाइन खेल, विज्ञापन, तीसरे पक्ष और वैकल्पिक क्लाउड सेव</h2>
+<p>गेम पूरी तरह ऑफलाइन खेला जा सकता है। इसमें सब कुछ बिना इंटरनेट के काम करता है; सिर्फ वैकल्पिक वीडियो विज्ञापनों को कनेक्शन चाहिए। डेली गुल्लक तारीख के आधार पर आपके डिवाइस पर ही बनती है। गेम में एनालिटिक्स, क्रैश रिपोर्टिंग, पेमेंट या सोशल लॉगिन की कोई सेवा नहीं है।</p>
+<p><strong>वैकल्पिक वीडियो विज्ञापन (Google AdMob)।</strong> आप इनाम के लिए एक छोटा वीडियो विज्ञापन देखना चुन सकते हैं: एक्स्ट्रा झटका या चुंबक चार्ज, या गेम के अंत में दोगुना जेब खर्च। विज्ञापन देखना कभी जरूरी नहीं है। ये विज्ञापन दिखाने के लिए गेम Google का Google Mobile Ads SDK इस्तेमाल करता है, जो शुरू होने पर, अगला विज्ञापन लोड करते समय और विज्ञापन दिखाए जाने पर Google से कनेक्ट होता है:</p>
+<ul>
+<li>Google क्या इकट्ठा और साझा करता है: आपके डिवाइस का IP पता, डिवाइस और ऐप पहचानकर्ता (विज्ञापन ID और ऐप सेट ID), आप विज्ञापनों के साथ कैसे इंटरैक्ट करते हैं, और डायग्नॉस्टिक जानकारी। Google इसका इस्तेमाल विज्ञापन दिखाने और मापने, एनालिटिक्स और धोखाधड़ी रोकने के लिए करता है। भेजे जाते समय यह एन्क्रिप्ट रहती है।</li>
+<li>हम <strong>सिर्फ गैर-व्यक्तिगत विज्ञापन</strong> माँगते हैं, जो सभी उम्र के लिए रेटेड (G) हों। ये गेम और सामान्य संदर्भ पर आधारित होते हैं, आपकी किसी प्रोफाइल पर नहीं।</li>
+<li>यूरोपीय आर्थिक क्षेत्र, यूनाइटेड किंगडम और स्विट्जरलैंड में, गेम शुरू होने पर Google का एक सहमति संदेश दिख सकता है। आप अपनी पसंद कभी भी <strong>सेटिंग्स &gt; जानकारी और क्रेडिट &gt; विज्ञापन गोपनीयता विकल्प</strong> में बदल सकते हैं, जो वहाँ दिखता है जहाँ नियम इसकी माँग करते हैं। अगर आप सहमति नहीं देते, या आप ऑफलाइन हैं, तो गेम बस कोई वीडियो विज्ञापन नहीं दिखाता।</li>
+<li>आप अपनी डिवाइस सेटिंग्स में अपनी विज्ञापन ID रीसेट या डिलीट कर सकते हैं (Android: सेटिंग्स &gt; निजता &gt; विज्ञापन)।</li>
+<li>Google इस डेटा को अपनी गोपनीयता नीति के तहत संभालता है: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> और <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+</ul>
+<p><strong>वैकल्पिक क्लाउड सेव।</strong> Android फोन और टैबलेट पर और iPhone और iPad पर, जहाँ आपके गेम का वर्जन यह सुविधा देता है, गेम आपकी प्रोग्रेस की एक कॉपी आपके अपने Google Play Games अकाउंट (Android) में या आपके Apple Game Center अकाउंट में रख सकता है, जो इसे आपके iCloud (iPhone, iPad) में रखता है। यह तब तक बंद रहता है जब तक कोई बड़ा इसे सेटिंग्स &gt; क्लाउड सेव &gt; कनेक्ट करो में, पहाड़े के एक छोटे सवाल (पैरेंटल गेट) के बाद, चालू नहीं करता। उसके बाद:</p>
+<ul>
+<li>क्या कॉपी होता है: सबसे अच्छे स्कोर, जेब खर्च (गेम के अंदर की रकम, असली पैसा नहीं), खरीदी गई चीजें, गुल्लक के रूप और कपड़े, बैकग्राउंड थीम और आपका लिखा हुआ हीरो का नाम। आपकी भाषा और आवाज की सेटिंग्स और अधूरा गेम डिवाइस पर ही रहते हैं।</li>
+<li>कॉपी आपके अपने Google या Apple अकाउंट में रहती है। हम इसे न देख सकते हैं, न इस तक पहुँच सकते हैं। Google (Google Play Games Services) और Apple (Game Center, iCloud) इसे, और इसके साथ आने वाले साइन-इन को (उदाहरण के लिए आपकी Play Games प्लेयर ID), अपनी-अपनी गोपनीयता नीतियों के तहत संभालते हैं। Google Play Games Services, Google की गोपनीयता नीति में बताए अनुसार, यह जानकारी भी प्रोसेस कर सकता है कि आप गेम का इस्तेमाल कैसे करते हैं।</li>
+<li>सेटिंग्स &gt; क्लाउड सेव &gt; डिस्कनेक्ट करो उस डिवाइस पर कॉपी होना बंद कर देता है। क्लाउड सेव चालू हो या बंद, गेम ऑफलाइन चलता रहता है।</li>
+</ul>
+<h2>4. अपना नतीजा शेयर करना</h2>
+<p>जब आप <strong>शेयर करो</strong> पर टैप करते हैं, तो गेम आपके स्कोर की एक तस्वीर बनाता है, जिसमें गेम के अंत में आपकी गुल्लक की झलक होती है, और एक छोटा टेक्स्ट तैयार करता है (गेम ऐप स्टोर पर आने के बाद उसमें गेम का लिंक होता है)। गेम खुद कुछ नहीं भेजता:</p>
+<ul>
+<li><strong>तस्वीर सेव करो</strong> उस तस्वीर को सिर्फ आपके डिवाइस पर सेव करता है (कंप्यूटर पर आपके Pictures फोल्डर में)।</li>
+<li><strong>Instagram, WhatsApp, Telegram, X, Facebook, LinkedIn</strong> और <strong>दूसरे ऐप…</strong> टेक्स्ट और तस्वीर के साथ कोई दूसरा ऐप या वेबसाइट खोलते हैं; कंप्यूटर पर तस्वीर आपके Pictures फोल्डर में सेव हो जाती है ताकि आप उसे जोड़ सकें, और टेक्स्ट आपके क्लिपबोर्ड पर रख दिया जाता है। क्योंकि इससे आप गेम से बाहर जाते हैं, इसलिए पहले कोई बड़ा पहाड़े का एक छोटा सवाल हल करता है (पैरेंटल गेट)।</li>
+</ul>
+<p>कुछ भेजना है या नहीं, और कहाँ, यह आप तय करते हैं। अगर आप इसे किसी दूसरे ऐप या वेबसाइट से भेजते हैं, तो उस सेवा की अपनी गोपनीयता नीति लागू होती है।</p>
+<h2>5. ऐप स्टोर</h2>
+<p>आप गेम Google Play या Apple App Store से डाउनलोड करते हैं। Google और Apple आपके डाउनलोड और डिवाइस की जानकारी अपनी-अपनी गोपनीयता नीतियों के तहत प्रोसेस करते हैं। वे अपने डेवलपर कंसोल के जरिए डेवलपर्स को गुमनाम, एकत्रित आँकड़े (जैसे इंस्टॉल की संख्या या क्रैश दर) भी दे सकते हैं। ये आँकड़े आपकी पहचान नहीं बताते, और हम इन्हें किसी और जानकारी के साथ नहीं जोड़ते।</p>
+<h2>6. बच्चे</h2>
+<p>यह गेम सामान्य दर्शकों के लिए बनाया गया है और खास तौर पर बच्चों के लिए नहीं है। हम किसी से भी, बच्चों सहित, कोई निजी डेटा इकट्ठा नहीं करते। वैकल्पिक वीडियो विज्ञापन गैर-व्यक्तिगत होते हैं और सिर्फ सभी उम्र के लिए रेटेड कंटेंट तक सीमित होते हैं (सेक्शन 3); कोई खरीदारी नहीं, कोई चैट नहीं और दूसरे खिलाड़ियों से संपर्क करने का कोई तरीका नहीं। क्लाउड सेव तब तक बंद रहता है जब तक कोई बड़ा इसे चालू नहीं करता (सेक्शन 3); बच्चों के अकाउंट उनके माता-पिता Google या Apple के जरिए संभालते हैं, और अगर किसी अकाउंट को इसकी अनुमति नहीं है, तो गेम बस ऑफलाइन चलता है।</p>
+<h2>7. आपके अधिकार</h2>
+<p>क्योंकि हम आपके बारे में कोई निजी डेटा इकट्ठा या स्टोर नहीं करते, इसलिए हमारी तरफ से देखने, सुधारने, एक्सपोर्ट करने या मिटाने के लिए कुछ भी नहीं है। आपकी सेव की गई प्रोग्रेस पूरी तरह आपके डिवाइस पर आपके नियंत्रण में है (सेक्शन 2 देखें)। विज्ञापन सेवा जो डेटा संभालती है, उसके लिए सेटिंग्स &gt; जानकारी और क्रेडिट &gt; विज्ञापन गोपनीयता विकल्प (जहाँ दिखे) इस्तेमाल करें, अपनी डिवाइस सेटिंग्स में अपनी विज्ञापन ID रीसेट या डिलीट करें, या Google से उसकी गोपनीयता नीति के जरिए संपर्क करें। अगर आपने क्लाउड सेव इस्तेमाल किया है, तो आप Android पर Play Games की सेटिंग्स में (इस गेम का डेटा डिलीट करें) या iPhone और iPad पर iCloud स्टोरेज की सेटिंग्स में कॉपी मिटा सकते हैं, और डिस्कनेक्ट करो से इसे कभी भी रोक सकते हैं (सेक्शन 3)। फिर भी कोई भी सवाल हो तो आप हमसे जरूर संपर्क करें।</p>
+<h2>8. इस नीति में बदलाव</h2>
+<p>अगर किसी आने वाले वर्जन में ऐसी सुविधाएँ जुड़ती हैं जो डेटा संभालती हैं (उदाहरण के लिए एनालिटिक्स, खरीदारी, व्यक्तिगत विज्ञापन या ऑनलाइन सुविधाएँ), तो हम वह वर्जन रिलीज होने से पहले इस नीति को अपडेट करेंगे, ऊपर दी गई लागू होने की तारीख बदलेंगे और, जहाँ कानून इसकी माँग करता है, पहले आपकी सहमति लेंगे।</p>
+<h2>9. संपर्क</h2>
+<p>इस नीति या गेम के बारे में सवाल: <strong><a href="mailto:alicancagdasdev@gmail.com">alicancagdasdev@gmail.com</a></strong></p>
+</article>
+<a class="back" href="../../?lang=hi">Badaba Studio पर वापस जाएँ</a>
+</main>
+<footer>© 2026 Badaba Studio</footer>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById("theme");
+  function label() { btn.setAttribute("aria-label", root.getAttribute("data-theme") === "dark" ? "लाइट मोड पर जाएँ" : "डार्क मोड पर जाएँ"); }
+  btn.addEventListener("click", function () {
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("badaba-theme", next); } catch (e) {}
+    label();
+  });
+  label();
+})();
+</script>
+</body>
+</html>

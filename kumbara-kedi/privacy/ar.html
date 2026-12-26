@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية · Coin Kitty · Badaba Studio</title>
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="../../img/badaba-cat-3d.svg" type="image/svg+xml">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem("badaba-theme"); } catch (e) {}
+  if (t !== "dark" && t !== "light") t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", t);
+})();
+</script>
+<style>
+@font-face { font-family: "Rubik"; src: url("../../fonts/Rubik-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("../../fonts/Nunito-Variable.ttf") format("truetype"); font-weight: 400 900; font-display: swap; }
+[data-theme="dark"] { --bg: #0A0F1F; --text: #F3F1FF; --muted: #B3B8DA; --surface: rgba(255, 255, 255, 0.05); --border: rgba(255, 255, 255, 0.12); --cyan: #3FD6FF; --code: rgba(255, 255, 255, 0.08); color-scheme: dark; }
+[data-theme="light"] { --bg: #F6F4FF; --text: #141A33; --muted: #4E5677; --surface: #FFFFFF; --border: rgba(20, 26, 51, 0.12); --cyan: #00799E; --code: #ECE9FA; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 500 17px/1.65 "Nunito", system-ui, sans-serif; }
+a { color: var(--cyan); }
+:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; border-radius: 8px; }
+header { border-bottom: 1px solid var(--border); }
+header div { max-width: 820px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font: 700 20px "Rubik", sans-serif; flex-grow: 1; }
+.brand img { width: 40px; height: 40px; }
+nav { display: flex; gap: 2px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 3px; }
+nav a { min-width: 44px; min-height: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 11px; text-decoration: none; color: var(--text); font-weight: 900; font-size: 13px; }
+nav a[aria-current="page"] { background: #FFC93C; color: #141A33; }
+.theme { width: 44px; height: 44px; border-radius: 14px; border: 1px solid var(--border); background: var(--surface); color: var(--text); display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
+.theme svg { width: 20px; height: 20px; }
+[data-theme="dark"] .sun-hide, [data-theme="light"] .moon-hide { display: none; }
+main { max-width: 820px; margin: 0 auto; padding: 32px 20px 48px; }
+article { background: var(--surface); border: 1px solid var(--border); border-radius: 28px; padding: 36px; }
+h1, h2, h3 { font-family: "Rubik", sans-serif; font-weight: 700; line-height: 1.2; }
+h1 { font-size: 34px; margin: 0 0 12px; }
+h2 { font-size: 22px; margin: 28px 0 8px; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+code { background: var(--code); border-radius: 6px; padding: 0 5px; }
+.back { display: inline-block; margin-top: 24px; font-weight: 800; }
+footer { text-align: center; color: var(--muted); font-size: 14px; padding: 0 20px 40px; }
+@media (max-width: 600px) { article { padding: 20px; border-radius: 22px; } h1 { font-size: 28px; } body { font-size: 16px; } }
+</style>
+</head>
+<body>
+<header><div>
+<a class="brand" href="../../?lang=ar"><img src="../../img/badaba-cat-3d.svg" alt="" width="40" height="40">Badaba Studio</a>
+<nav aria-label="اللغة"><a href="en.html" lang="en">EN</a><a href="tr.html" lang="tr">TR</a><a href="es.html" lang="es">ES</a><a href="fr.html" lang="fr">FR</a><a href="zh.html" lang="zh">ZH</a><a href="ar.html" lang="ar" aria-current="page">AR</a><a href="hi.html" lang="hi">HI</a></nav>
+<button type="button" class="theme" id="theme" aria-label="">
+<svg class="moon-hide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"></path></svg>
+<svg class="sun-hide" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>
+</button>
+</div></header>
+<main>
+<article>
+<h1>سياسة الخصوصية</h1>
+<p><strong>اللعبة:</strong> Coin Kitty (واسمها بالتركية Kumbara Kedi)</p>
+<p><strong>تاريخ السريان:</strong> 28 نوفمبر 2026 (2026-11-28)</p>
+<p>توضّح هذه السياسة كيف تتعامل اللعبة ("اللعبة" أو "نحن") مع المعلومات. باختصار: <strong>نحن لا نجمع أي بيانات شخصية بأنفسنا.</strong> تقدّم اللعبة إعلانات فيديو اختيارية مقابل مكافآت داخل اللعبة؛ وتأتي هذه الإعلانات من Google AdMob، التي تجمع بعض معلومات الجهاز عند طلب إعلان أو عرضه (القسم 3). وإذا فعّلت الحفظ السحابي الاختياري، تُحفظ نسخة من تقدّمك في حسابك الخاص على Google Play Games أو Apple Game Center، ولا يمكننا الاطلاع عليها.</p>
+<h2>1. المعلومات التي نجمعها</h2>
+<p>لا شيء. ليس للعبة حساب ولا تسجيل دخول ولا اشتراك خاص بها. ولا تطلب اسمك أو بريدك الإلكتروني أو رقم هاتفك أو موقعك أو جهات اتصالك أو صورك أو أي معلومات شخصية أخرى، ولا نتلقّى أي بيانات عنك. يمكنك كتابة اسم لبطل اللعبة (مثلًا بدلًا من "Richie")؛ ويبقى هذا الاسم في ملف الحفظ على جهازك (القسم 2) ولا يُرسَل إلى أي مكان أبدًا. أمّا خدمة الإعلانات الموصوفة في القسم 3 فتديرها Google، لا نحن.</p>
+<h2>2. المعلومات المحفوظة على جهازك</h2>
+<p>للحفاظ على تقدّمك، تحفظ اللعبة ملفًا صغيرًا على جهازك فقط. ويحتوي على أشياء مثل:</p>
+<ul>
+<li>أفضل نتائجك ونتائج حصّالة اليوم،</li>
+<li>مصروفك (مبلغ داخل اللعبة، وليس مالًا حقيقيًا)، وزينة الغرفة، وأشكال الحصّالة التي فتحتها،</li>
+<li>إعداداتك، مثل اللغة والصوت.</li>
+<li>اسم البطل الذي كتبته، إذا غيّرته.</li>
+</ul>
+<p>لا يغادر هذا الملف جهازك عن طريق اللعبة أبدًا، ولا يمكننا رؤيته أو الوصول إليه. يمكنك حذفه في أي وقت بإلغاء تثبيت اللعبة أو بمسح بيانات اللعبة من إعدادات جهازك. وحذفه يعيد تقدّمك إلى البداية أيضًا.</p>
+<p>بحسب إعدادات جهازك، قد يضمّ هاتفك أو جهازك اللوحي بيانات التطبيقات في نسخه الاحتياطية الخاصة (مثل النسخ الاحتياطية في Google أو iCloud). وتتولّى Google أو Apple هذه النسخ الاحتياطية وفق سياسات الخصوصية الخاصة بهما، لا نحن.</p>
+<h2>3. اللعب دون اتصال، والإعلانات، والأطراف الثالثة، والحفظ السحابي الاختياري</h2>
+<p>تعمل اللعبة بالكامل دون اتصال. كل ما فيها يعمل دون إنترنت؛ ولا تحتاج إلى اتصال إلا إعلانات الفيديو الاختيارية. تُنشأ حصّالة اليوم على جهازك انطلاقًا من التاريخ. ولا تحتوي اللعبة على أي خدمات للتحليلات أو تقارير الأعطال أو المدفوعات أو تسجيل الدخول عبر الشبكات الاجتماعية.</p>
+<p><strong>إعلانات الفيديو الاختيارية (Google AdMob).</strong> يمكنك أن تختار مشاهدة إعلان فيديو قصير مقابل مكافأة: رصيد إضافي من الهزّة أو المغناطيس، أو مضاعفة المصروف في نهاية اللعبة. المشاهدة ليست مطلوبة أبدًا. ولتقديم هذه الإعلانات، تستخدم اللعبة حزمة Google Mobile Ads SDK من Google، التي تتصل بـ Google عند بدء تشغيلها، وعند تحميل الإعلان التالي، وعند عرض إعلان:</p>
+<ul>
+<li>ما تجمعه Google وتشاركه: عنوان IP لجهازك، ومعرّفات الجهاز والتطبيق (المعرّف الإعلاني ومعرّف مجموعة التطبيقات)، وطريقة تفاعلك مع الإعلانات، ومعلومات تشخيصية. وتستخدمها Google لعرض الإعلانات وقياسها، ولأغراض التحليلات، ولمنع الاحتيال. وتكون هذه البيانات مشفّرة أثناء النقل.</li>
+<li>نطلب <strong>إعلانات غير مخصّصة فقط</strong>، ومصنّفة لجميع الأعمار (G). وهي تعتمد على اللعبة والسياق العام، لا على ملف تعريفي عنك.</li>
+<li>في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا، قد تظهر رسالة موافقة من Google عند بدء اللعبة. ويمكنك تغيير اختياراتك في أي وقت من <strong>الإعدادات &gt; حول اللعبة والشكر &gt; خيارات خصوصية الإعلانات</strong>، وتظهر حيثما تقتضي القواعد ذلك. وإذا لم تمنح موافقتك، أو كنت غير متصل، فلن تعرض اللعبة أي إعلانات فيديو ببساطة.</li>
+<li>يمكنك إعادة تعيين معرّفك الإعلاني أو حذفه من إعدادات جهازك (Android: الإعدادات &gt; الخصوصية &gt; الإعلانات).</li>
+<li>تتعامل Google مع هذه البيانات وفق سياسة الخصوصية الخاصة بها: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> و <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+</ul>
+<p><strong>الحفظ السحابي الاختياري.</strong> على هواتف Android وأجهزتها اللوحية وعلى iPhone وiPad، حيثما يتوفّر ذلك في نسختك من اللعبة، يمكن للعبة أن تحفظ نسخة من تقدّمك في حسابك الخاص على Google Play Games (Android) أو في حسابك على Apple Game Center الذي يحفظها في iCloud الخاص بك (iPhone وiPad). ويبقى معطّلًا إلى أن يفعّله أحد الكبار من الإعدادات &gt; الحفظ السحابي &gt; ربط، بعد سؤال قصير من جدول الضرب (بوابة الوالدين). وبعد ذلك:</p>
+<ul>
+<li>ما يُنسخ: أفضل النتائج، والمصروف (مبلغ داخل اللعبة، وليس مالًا حقيقيًا)، والأشياء التي اشتريتها، وأشكال الحصّالة والملابس، وسمة الخلفية، واسم البطل الذي كتبته. أمّا إعدادات اللغة والصوت واللعبة غير المكتملة فتبقى على الجهاز.</li>
+<li>توجد النسخة في حسابك الخاص لدى Google أو Apple. ولا يمكننا رؤيتها أو الوصول إليها. وتتولّى Google (خدمات Google Play Games) وApple (Game Center وiCloud) التعامل معها، ومع تسجيل الدخول المرتبط بها (مثل معرّف اللاعب في Play Games)، وفق سياسات الخصوصية الخاصة بهما. وقد تعالج خدمات Google Play Games أيضًا معلومات عن طريقة استخدامك للعبة، كما هو موضّح في سياسة الخصوصية لدى Google.</li>
+<li>يؤدي خيار الإعدادات &gt; الحفظ السحابي &gt; إلغاء الربط إلى إيقاف النسخ على ذلك الجهاز. وتواصل اللعبة العمل دون اتصال سواء كان الحفظ السحابي مفعّلًا أم معطّلًا.</li>
+</ul>
+<h2>4. مشاركة نتيجتك</h2>
+<p>عندما تلمس <strong>مشاركة</strong>، ترسم اللعبة صورة لنتيجتك مع لقطة لحصّالتك في نهاية اللعبة، وتُعدّ نصًا قصيرًا (مع رابط للعبة بعد توفّرها في متجر التطبيقات). ولا ترسل اللعبة نفسها أي شيء:</p>
+<ul>
+<li><strong>حفظ الصورة</strong> يحفظ تلك الصورة على جهازك فقط (في مجلد الصور على الكمبيوتر).</li>
+<li><strong>Instagram وWhatsApp وTelegram وX وFacebook وLinkedIn</strong> و<strong>تطبيقات أخرى</strong> تفتح تطبيقًا أو موقعًا آخر مع النص والصورة؛ وعلى الكمبيوتر تُحفظ الصورة في مجلد الصور لتضيفها بنفسك ويُنسخ النص إلى الحافظة. ولأنّ ذلك يعني مغادرة اللعبة، يجيب أحد الكبار أولًا عن سؤال قصير من جدول الضرب (بوابة الوالدين).</li>
+</ul>
+<p>أنت من يقرّر هل ترسل شيئًا، وإلى أين. وإذا أرسلته عبر تطبيق أو موقع آخر، تنطبق سياسة الخصوصية الخاصة بتلك الخدمة.</p>
+<h2>5. متاجر التطبيقات</h2>
+<p>تنزّل اللعبة من Google Play أو Apple App Store. وتعالج Google وApple معلومات عن تنزيلك وجهازك وفق سياسات الخصوصية الخاصة بهما. وقد تقدّمان للمطوّرين أيضًا إحصاءات مجهولة الهوية ومجمّعة (مثل أعداد التثبيت أو معدّلات الأعطال) عبر لوحات المطوّرين. ولا تحدّد هذه الإحصاءات هويتك، ولا ندمجها مع أي معلومات أخرى.</p>
+<h2>6. الأطفال</h2>
+<p>صُنعت اللعبة لجمهور عام، وليست موجّهة إلى الأطفال تحديدًا. ولا نجمع أي بيانات شخصية من أي أحد، بمن في ذلك الأطفال. إعلانات الفيديو الاختيارية غير مخصّصة ومقتصرة على محتوى مصنّف لجميع الأعمار (القسم 3)؛ ولا توجد مشتريات ولا دردشة ولا أي وسيلة للتواصل مع لاعبين آخرين. ويبقى الحفظ السحابي معطّلًا إلى أن يفعّله أحد الكبار (القسم 3)؛ ويدير الوالدان حسابات الأطفال عبر Google أو Apple، وإذا كان الحساب لا يُسمح له باستخدامه، تعمل اللعبة ببساطة دون اتصال.</p>
+<h2>7. حقوقك</h2>
+<p>لأننا لا نجمع أي بيانات شخصية عنك ولا نحتفظ بها، فلا يوجد لدينا ما يمكن الوصول إليه أو تصحيحه أو تصديره أو حذفه. تقدّمك المحفوظ تحت سيطرتك الكاملة على جهازك (انظر القسم 2). أمّا البيانات التي تتعامل معها خدمة الإعلانات، فاستخدم الخيارات في الإعدادات &gt; حول اللعبة والشكر &gt; خيارات خصوصية الإعلانات (حيثما تظهر)، أو أعد تعيين معرّفك الإعلاني أو احذفه من إعدادات جهازك، أو تواصل مع Google عبر سياسة الخصوصية الخاصة بها. وإذا استخدمت الحفظ السحابي، يمكنك حذف النسخة من إعدادات Play Games على Android (احذف بيانات هذه اللعبة) أو من إعدادات تخزين iCloud على iPhone وiPad، وإيقافه في أي وقت عبر إلغاء الربط (القسم 3). ومع ذلك يسعدنا تواصلك معنا بشأن أي سؤال.</p>
+<h2>8. التغييرات على هذه السياسة</h2>
+<p>إذا أضاف إصدار مستقبلي ميزات تتعامل مع البيانات (مثل التحليلات أو المشتريات أو الإعلانات المخصّصة أو الميزات عبر الإنترنت)، فسنحدّث هذه السياسة قبل إصدار تلك النسخة، ونغيّر تاريخ السريان أعلاه، ونطلب موافقتك أولًا حيثما يقتضي القانون ذلك.</p>
+<h2>9. التواصل</h2>
+<p>للأسئلة حول هذه السياسة أو اللعبة: <strong><a href="mailto:alicancagdasdev@gmail.com">alicancagdasdev@gmail.com</a></strong></p>
+</article>
+<a class="back" href="../../?lang=ar">العودة إلى Badaba Studio</a>
+</main>
+<footer>© 2026 Badaba Studio</footer>
+<script>
+(function () {
+  var root = document.documentElement, btn = document.getElementById("theme");
+  function label() { btn.setAttribute("aria-label", root.getAttribute("data-theme") === "dark" ? "التبديل إلى الوضع الفاتح" : "التبديل إلى الوضع الداكن"); }
+  btn.addEventListener("click", function () {
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("badaba-theme", next); } catch (e) {}
+    label();
+  });
+  label();
+})();
+</script>
+</body>
+</html>
